@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Remove default margins and ensure full screen */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Host Grotesk', sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Host Grotesk', sans-serif;
+}
+
+/* Custom Leaflet Popup Styles */
+.leaflet-popup {
+  margin-bottom: 20px !important;
+  z-index: 1000 !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  max-height: 80vh !important;
+  overflow: visible !important;
+  background: white !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  max-width: 500px !important;
+  min-width: 300px !important;
+  overflow: visible !important;
+}
+
+.leaflet-popup-tip-container {
+  display: block !important;
+  z-index: 999 !important;
+}
+
+.custom-popup .leaflet-popup-content {
+  max-height: 70vh !important;
+  overflow-y: auto !important;
+}
+
+/* Custom Flag Icon Styles */
+.custom-flag-icon {
+  overflow: visible !important;
+  width: 40px !important;
+  height: 30px !important;
+  background: none !important;
+  border: none !important;
+}
+
+.custom-flag-icon div {
+  overflow: visible !important;
+}
